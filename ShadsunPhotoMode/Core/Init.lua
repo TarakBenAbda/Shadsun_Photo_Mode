@@ -9,10 +9,14 @@ local addonName, ns = ...
 
 ns.name = addonName
 ns.title = "Shadsun Photo Mode"
-ns.version = "1.4.0"
+ns.version = "1.4.1"
 ns.author = "Tarak Ben Abda"        -- auteur du code (non affiché en jeu)
 ns.signature = "Créé par Shadsun"   -- signature visible dans l'interface / UI credit
-ns.icon = "Interface\\Icons\\INV_Misc_Spyglass_03"
+-- Logo de l'add-on (Media) : icône 64 px (objectif), médaillon 128 px, logo 256 px.
+-- Add-on logo (Media): 64 px icon (lens), 128 px medallion, 256 px logo.
+ns.icon = "Interface\\AddOns\\ShadsunPhotoMode\\Media\\icon"
+ns.medallion = "Interface\\AddOns\\ShadsunPhotoMode\\Media\\medaillon"
+ns.logo = "Interface\\AddOns\\ShadsunPhotoMode\\Media\\logo"
 
 -- -----------------------------------------------------------------------------
 -- Bus d'événements interne / internal message bus

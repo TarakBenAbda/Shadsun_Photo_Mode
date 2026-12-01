@@ -414,6 +414,20 @@ check("Élément décoché pendant le mode : appliqué aussitôt", CV.UnitNameHo
 integral(ns).hide.hostile = true; ns.Photo.Refresh()
 press()
 ok, n = allReal(); check("Restauration après modifications", ok, n)
+-- Logo de l'add-on (1.4.1) : fichiers, .toc, minicarte, fenêtre, Options > AddOns
+-- Add-on logo (1.4.1): files, .toc, minimap, window, Options > AddOns
+do
+    local function exists(path) local h = io.open(path, "rb"); if h then h:close() return true end return false end
+    local media = ADDON .. "/Media/"
+    check("Logo : icône, médaillon et logo livrés (Media)", exists(media .. "icon.tga") and exists(media .. "medaillon.tga") and exists(media .. "logo.tga"))
+    local h = assert(io.open(ADDON .. "/ShadsunPhotoMode.toc", "rb")); local toc = h:read("*a"); h:close()
+    check("Logo : icône déclarée dans le .toc (liste des add-ons)", toc:find("## IconTexture: Interface\\AddOns\\ShadsunPhotoMode\\Media\\icon", 1, true) ~= nil)
+    check("Logo : icône du bouton de minicarte", ns.icon == "Interface\\AddOns\\ShadsunPhotoMode\\Media\\icon")
+    check("Logo : médaillon en haut à gauche de la fenêtre principale", f.logo ~= nil and f.logo.__tex == ns.medallion)
+    local canvas = M.settingsCategory and M.settingsCategory.frame
+    check("Logo : affiché dans Échap > Options > AddOns", canvas ~= nil and canvas.logo ~= nil and canvas.logo.__tex == ns.logo)
+end
+
 -- Mise en page : aucun bouton ne dépasse / layout: no button overflows
 local overflow = {}
 for _, r in ipairs(ns.UI.keyRows) do

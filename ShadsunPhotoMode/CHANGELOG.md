@@ -1,5 +1,8 @@
 # Journal des modifications
 
+## 1.4.1 – décembre 2026
+- Nouveau logo (Aurelia et Morgana, objectif d'appareil photo) : icône du bouton de minicarte et du bouton d'activation, icône dans la liste des add-ons (écran de sélection du personnage), grand médaillon en haut à gauche de la fenêtre principale (comme Gold Lens), logo dans Échap > Options > AddOns. Remplace l'icône de longue-vue du jeu.
+
 ## 1.4.0 – novembre 2026
 - Tous les choix (profil de la touche principale, langue, format, qualité, profil modifié, météo, démarrage et vitesse de la rotation, côté de la vue par-dessus l'épaule) passent par des listes déroulantes au style Gold Lens : un seul clic pour choisir, choix actuel coché.
 

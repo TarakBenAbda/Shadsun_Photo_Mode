@@ -6,6 +6,8 @@ A **World of Warcraft Forever** add-on (English and French interface): one key h
 
 Created by Shadsun (Tarak Ben Abda).
 
+<p align="center"><img src="docs/logo.png" width="220" alt="Shadsun Photo Mode logo"></p>
+
 ## What it hides
 
 - The whole UI, add-ons included.
@@ -54,6 +56,8 @@ GPL v3. Embedded libraries (LibStub, CallbackHandler, LibDataBroker, LibDBIcon) 
 Add-on pour **World of Warcraft Forever** (interface en français et en anglais) : une touche masque tout ce qui n'appartient pas au monde 3D, pour des captures immersives ou simplement pour profiter du paysage. La même touche restaure exactement vos réglages.
 
 Créé par Shadsun (Tarak Ben Abda).
+
+<p align="center"><img src="docs/logo.png" width="220" alt="Logo Shadsun Photo Mode"></p>
 
 ## Ce qui est masqué
 

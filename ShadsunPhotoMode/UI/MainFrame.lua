@@ -569,17 +569,23 @@ ns.On("JOURNAL_CHANGED", function() UI.Refresh() end)
 ns.OnLogin(function()
     if not (Settings and Settings.RegisterCanvasLayoutCategory and Settings.RegisterAddOnCategory) then return end
     local canvas = CreateFrame("Frame")
+    -- Logo de l'add-on à gauche, textes à droite / add-on logo, texts beside it
+    local logo = canvas:CreateTexture(nil, "ARTWORK")
+    logo:SetSize(128, 128)
+    logo:SetPoint("TOPLEFT", 12, -8)
+    logo:SetTexture(ns.logo)
+    canvas.logo = logo
     local t = W.Text(canvas, "GameFontNormalLarge", ns.title .. " " .. ns.version)
-    t:SetPoint("TOPLEFT", 16, -16)
-    local d = W.Text(canvas, "GameFontHighlight", "La configuration complète se trouve dans la fenêtre de l'add-on.", "LEFT", 500)
-    d:SetPoint("TOPLEFT", 16, -48)
+    t:SetPoint("TOPLEFT", 156, -20)
+    local d = W.Text(canvas, "GameFontHighlight", "La configuration complète se trouve dans la fenêtre de l'add-on.", "LEFT", 420)
+    d:SetPoint("TOPLEFT", 156, -52)
     local b = W.Button(canvas, "Ouvrir la configuration", 200, 24, function()
         if SettingsPanel and SettingsPanel:IsShown() and HideUIPanel and not InCombatLockdown() then HideUIPanel(SettingsPanel) end
         UI.Show()
     end)
-    b:SetPoint("TOPLEFT", 16, -80)
+    b:SetPoint("TOPLEFT", 156, -84)
     local c = W.Text(canvas, "GameFontDisableSmall", ns.signature)
-    c:SetPoint("TOPLEFT", 16, -116)
+    c:SetPoint("TOPLEFT", 156, -120)
     local ok, category = pcall(Settings.RegisterCanvasLayoutCategory, canvas, ns.title)
     if ok and category then
         pcall(Settings.RegisterAddOnCategory, category)

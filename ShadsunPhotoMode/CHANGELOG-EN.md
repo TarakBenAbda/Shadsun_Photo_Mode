@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.1 – December 2026
+- New logo (Aurelia and Morgana, camera lens): minimap button and toggle button icon, icon in the add-on list (character selection screen), large medallion on the top-left corner of the main window (as in Gold Lens), logo in Esc > Options > AddOns. Replaces the game's spyglass icon.
+
 ## 1.4.0 – November 2026
 - Every choice (main key profile, language, format, quality, edited profile, weather, rotation start and speed, over-the-shoulder side) now uses Gold Lens style dropdowns: one click to choose, current choice ticked.
 

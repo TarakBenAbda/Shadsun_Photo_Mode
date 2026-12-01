@@ -94,6 +94,9 @@ function W.Section(parent, text, width)
 end
 
 -- Fenêtre déplaçable avec mémorisation de position / movable window
+-- Médaillon de la fenêtre principale (taille, décalage) / main-window medallion
+W.MEDALLION_SIZE, W.MEDALLION_X, W.MEDALLION_Y = 76, -22, 34
+
 function W.Window(globalName, w, h, titleText, posKey)
     local f = CreateFrame("Frame", globalName, UIParent, "BackdropTemplate")
     f:SetSize(w, h)
@@ -122,14 +125,27 @@ function W.Window(globalName, w, h, titleText, posKey)
         end
     end
     f:RestorePosition()
-    local logo = f:CreateTexture(nil, "ARTWORK")
-    logo:SetSize(24, 24)
-    logo:SetPoint("TOPLEFT", 10, -6)
-    logo:SetTexture(ns.icon)
-    logo:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+    -- Fenêtre principale : grand médaillon posé sur le coin supérieur gauche,
+    -- qui déborde du cadre (comme Gold Lens) ; autres fenêtres : icône.
+    -- Main window: large medallion overlapping the top-left corner (as in
+    -- Gold Lens); other windows: small icon.
+    local logo = f:CreateTexture(nil, "OVERLAY", nil, 7)
+    local titleX = 40
+    if posKey == "main" then
+        local sz, mx, my = W.MEDALLION_SIZE, W.MEDALLION_X, W.MEDALLION_Y
+        logo:SetSize(sz, sz)
+        logo:SetPoint("TOPLEFT", mx, my)
+        logo:SetTexture(ns.medallion)
+        if f.SetClampRectInsets then f:SetClampRectInsets(mx, 0, my, 0) end
+        titleX = mx + sz + 8
+    else
+        logo:SetSize(24, 24)
+        logo:SetPoint("TOPLEFT", 10, -6)
+        logo:SetTexture(ns.icon)
+    end
     f.logo = logo
     local title = W.Text(f, "GameFontNormalLarge", titleText)
-    title:SetPoint("TOPLEFT", 40, -11)
+    title:SetPoint("TOPLEFT", titleX, -11)
     f.title = title
     local rule = f:CreateTexture(nil, "ARTWORK")
     rule:SetHeight(1)
