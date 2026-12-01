@@ -1,0 +1,23 @@
+<!--
+  Shadsun Photo Mode - Bindings.xml
+  Auteur : Tarak Ben Abda – novembre 2026
+  FR : Raccourcis personnalisables (fenêtre de l'add-on, ou Options > Raccourcis > AddOns).
+       Les actions qui basculent le mode sont reprises par des boutons sécurisés
+       pour pouvoir aussi effacer la cible (/cleartarget).
+  EN : Customisable keys. Toggle actions are taken over by secure buttons
+       so they can also clear the target.
+-->
+<Bindings>
+  <Binding name="SHADSUNPHOTOMODE_TOGGLE" header="SHADSUNPHOTOMODE" category="ADDONS">ShadsunPhotoMode_Binding("TOGGLE")</Binding>
+  <Binding name="SHADSUNPHOTOMODE_SHOT" category="ADDONS">ShadsunPhotoMode_Binding("SHOT")</Binding>
+  <Binding name="SHADSUNPHOTOMODE_GRID" category="ADDONS">ShadsunPhotoMode_Binding("GRID")</Binding>
+  <Binding name="SHADSUNPHOTOMODE_P_BALADE" category="ADDONS">ShadsunPhotoMode_Binding("P_BALADE")</Binding>
+  <Binding name="SHADSUNPHOTOMODE_P_CINEMA" category="ADDONS">ShadsunPhotoMode_Binding("P_CINEMA")</Binding>
+  <Binding name="SHADSUNPHOTOMODE_P_PAYSAGE" category="ADDONS">ShadsunPhotoMode_Binding("P_PAYSAGE")</Binding>
+  <Binding name="SHADSUNPHOTOMODE_P_PERSO1" category="ADDONS">ShadsunPhotoMode_Binding("P_PERSO1")</Binding>
+  <Binding name="SHADSUNPHOTOMODE_P_PERSO2" category="ADDONS">ShadsunPhotoMode_Binding("P_PERSO2")</Binding>
+  <Binding name="SHADSUNPHOTOMODE_VIEW1" category="ADDONS">ShadsunPhotoMode_Binding("VIEW1")</Binding>
+  <Binding name="SHADSUNPHOTOMODE_VIEW2" category="ADDONS">ShadsunPhotoMode_Binding("VIEW2")</Binding>
+  <Binding name="SHADSUNPHOTOMODE_VIEW3" category="ADDONS">ShadsunPhotoMode_Binding("VIEW3")</Binding>
+  <Binding name="SHADSUNPHOTOMODE_VIEW4" category="ADDONS">ShadsunPhotoMode_Binding("VIEW4")</Binding>
+</Bindings>

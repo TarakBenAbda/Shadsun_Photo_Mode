@@ -1,0 +1,35 @@
+## Interface: 16001
+## Title: Shadsun Photo Mode
+## Notes: Full photo mode: hides the UI, every overhead name, nameplates, soft targeting and circles, then restores your own settings.
+## Notes-frFR: Mode photo intégral : masque l'interface, tous les noms, les barres de vie, le ciblage doux et les cercles, puis restaure vos propres réglages.
+## Author: Shadsun
+## Version: 1.4.0
+## X-Code-Author: Tarak Ben Abda
+## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
+## SavedVariables: ShadsunPhotoModeDB
+## AddonCompartmentFunc: ShadsunPhotoMode_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: ShadsunPhotoMode_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: ShadsunPhotoMode_OnAddonCompartmentLeave
+
+# Bibliothèques embarquées / embedded libraries
+Libs\LibStub.lua
+Libs\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0.lua
+
+# Noyau / core
+Core\Init.lua
+Locale\enUS.lua
+Core\Util.lua
+Core\Profiles.lua
+Core\Database.lua
+Core\Diagnostics.lua
+Core\PhotoMode.lua
+Core\Effects.lua
+Core\Capture.lua
+
+# Interface / UI
+UI\Widgets.lua
+UI\MainFrame.lua
+UI\Minimap.lua
+UI\Commands.lua
