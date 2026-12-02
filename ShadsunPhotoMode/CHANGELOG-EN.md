@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.2 – December 2026
+- Main window medallion enlarged (92 px), same size as in Shadsun Gold Lens and Shadsun Quest Export.
+- Can be installed and updated from the Shadsun Gold Lens app (Photo Mode page), which also shows the latest photos with captions from the journal.
+
 ## 1.4.1 – December 2026
 - New logo (Aurelia and Morgana, camera lens): minimap button and toggle button icon, icon in the add-on list (character selection screen), large medallion on the top-left corner of the main window (as in Gold Lens), logo in Esc > Options > AddOns. Replaces the game's spyglass icon.
 

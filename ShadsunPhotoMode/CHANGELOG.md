@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 1.4.2 – décembre 2026
+- Médaillon de la fenêtre principale agrandi (92 px), à la même taille que dans Shadsun Gold Lens et Shadsun Quest Export.
+- Installation et mise à jour possibles depuis l'application Shadsun Gold Lens (page Photo Mode), qui affiche aussi les dernières photos avec leur légende tirée du carnet.
+
 ## 1.4.1 – décembre 2026
 - Nouveau logo (Aurelia et Morgana, objectif d'appareil photo) : icône du bouton de minicarte et du bouton d'activation, icône dans la liste des add-ons (écran de sélection du personnage), grand médaillon en haut à gauche de la fenêtre principale (comme Gold Lens), logo dans Échap > Options > AddOns. Remplace l'icône de longue-vue du jeu.
 

@@ -95,7 +95,7 @@ end
 
 -- Fenêtre déplaçable avec mémorisation de position / movable window
 -- Médaillon de la fenêtre principale (taille, décalage) / main-window medallion
-W.MEDALLION_SIZE, W.MEDALLION_X, W.MEDALLION_Y = 76, -22, 34
+W.MEDALLION_SIZE, W.MEDALLION_X, W.MEDALLION_Y = 92, -28, 50
 
 function W.Window(globalName, w, h, titleText, posKey)
     local f = CreateFrame("Frame", globalName, UIParent, "BackdropTemplate")

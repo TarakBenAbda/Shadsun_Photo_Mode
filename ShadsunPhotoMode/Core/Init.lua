@@ -9,7 +9,7 @@ local addonName, ns = ...
 
 ns.name = addonName
 ns.title = "Shadsun Photo Mode"
-ns.version = "1.4.1"
+ns.version = "1.4.2"
 ns.author = "Tarak Ben Abda"        -- auteur du code (non affiché en jeu)
 ns.signature = "Créé par Shadsun"   -- signature visible dans l'interface / UI credit
 -- Logo de l'add-on (Media) : icône 64 px (objectif), médaillon 128 px, logo 256 px.
